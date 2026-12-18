@@ -3175,9 +3175,9 @@
     }
   ],
   "freshness": {
-    "generated_at": "2026-12-18T05:15:41.909276+00:00",
+    "generated_at": "2026-12-18T12:38:19.478526+00:00",
     "latest_match_date": "2026-12-14",
-    "match_snapshot_at": "2026-12-18T05:15:41.273778+00:00",
+    "match_snapshot_at": "2026-12-18T12:38:18.962583+00:00",
     "source_notes": [
       "Official TFF fixture snapshot passed structural validation.",
       "Market values were not used; all 18 clubs came from TFF."
@@ -21856,6 +21856,29 @@
     },
     {
       "generated_at": "2026-12-18T05:15:41.909276+00:00",
+      "probabilities": {
+        "Amed Sporti̇f Faali̇yetler": 0.0003712,
+        "Arca Çorum FK": 0.0,
+        "Beşi̇ktaş A.Ş.": 0.0169184,
+        "Corendon Alanyaspor": 0.0,
+        "Erzurumspor FK": 0.0,
+        "Eyüpspor": 0.0,
+        "Fenerbahçe A.Ş.": 0.0533514,
+        "Galatasaray A.Ş.": 0.889569,
+        "Gazi̇antep Futbol Kulübü A.Ş.": 0.0,
+        "Gençlerbi̇rli̇ği̇": 0.0,
+        "Göztepe A.Ş.": 7.6e-6,
+        "Kasimpaşa A.Ş.": 0.0000284,
+        "Kocaeli̇spor": 8.2e-6,
+        "Samsunspor A.Ş.": 0.0,
+        "Trabzonspor A.Ş.": 0.0397218,
+        "Tümosan Konyaspor": 0.0,
+        "Çaykur Ri̇zespor A.Ş.": 8e-7,
+        "İstanbul Başakşehi̇r FK": 0.0000232
+      }
+    },
+    {
+      "generated_at": "2026-12-18T12:38:19.478526+00:00",
       "probabilities": {
         "Amed Sporti̇f Faali̇yetler": 0.0003712,
         "Arca Çorum FK": 0.0,
