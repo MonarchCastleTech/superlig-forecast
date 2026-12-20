@@ -394,73 +394,80 @@
   },
   "championship": [
     {
-      "champion_count": 4365714,
-      "champion_probability": 0.8731428,
-      "ci95_half_width": 0.00029172340126380926,
+      "champion_count": 4366107,
+      "champion_probability": 0.8732214,
+      "ci95_half_width": 0.0002916461382338415,
       "club": "Galatasaray A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 277864,
-      "champion_probability": 0.0555728,
-      "ci95_half_width": 0.00020081051591928876,
+      "champion_count": 277965,
+      "champion_probability": 0.055593,
+      "ci95_half_width": 0.0002008448606946175,
       "club": "Trabzonspor A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 227835,
-      "champion_probability": 0.045567,
-      "ci95_half_width": 0.0001827969777211087,
+      "champion_count": 227153,
+      "champion_probability": 0.0454306,
+      "ci95_half_width": 0.0001825362228699342,
       "club": "Fenerbahçe A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 123086,
-      "champion_probability": 0.0246172,
-      "ci95_half_width": 0.00013582444611476762,
+      "champion_count": 123352,
+      "champion_probability": 0.0246704,
+      "ci95_half_width": 0.000135967423209626,
       "club": "Beşi̇ktaş A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 5020,
-      "champion_probability": 0.001004,
-      "ci95_half_width": 0.000027760021634481484,
+      "champion_count": 4982,
+      "champion_probability": 0.0009964,
+      "ci95_half_width": 0.000027654859427351506,
       "club": "Amed Sporti̇f Faali̇yetler",
       "squad_value_eur": null
     },
     {
-      "champion_count": 241,
-      "champion_probability": 0.0000482,
-      "ci95_half_width": 6.085329819183443e-6,
+      "champion_count": 225,
+      "champion_probability": 0.000045,
+      "ci95_half_width": 5.8798676985115915e-6,
       "club": "Kasimpaşa A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 113,
-      "champion_probability": 0.0000226,
-      "ci95_half_width": 4.1669700710320446e-6,
+      "champion_count": 107,
+      "champion_probability": 0.0000214,
+      "ci95_half_width": 4.054836142210039e-6,
       "club": "İstanbul Başakşehi̇r FK",
       "squad_value_eur": null
     },
     {
-      "champion_count": 75,
-      "champion_probability": 0.000015,
-      "ci95_half_width": 3.394794121592648e-6,
+      "champion_count": 65,
+      "champion_probability": 0.000013,
+      "ci95_half_width": 3.1603844946335245e-6,
       "club": "Kocaeli̇spor",
       "squad_value_eur": null
     },
     {
-      "champion_count": 26,
-      "champion_probability": 5.2e-6,
-      "ci95_half_width": 1.9988104524009274e-6,
+      "champion_count": 22,
+      "champion_probability": 4.4e-6,
+      "ci95_half_width": 1.8386389328317836e-6,
       "club": "Göztepe A.Ş.",
       "squad_value_eur": null
     },
     {
-      "champion_count": 26,
-      "champion_probability": 5.2e-6,
-      "ci95_half_width": 1.9988104524009274e-6,
+      "champion_count": 21,
+      "champion_probability": 4.2e-6,
+      "ci95_half_width": 1.796365900042416e-6,
       "club": "Çaykur Ri̇zespor A.Ş.",
+      "squad_value_eur": null
+    },
+    {
+      "champion_count": 1,
+      "champion_probability": 2e-7,
+      "ci95_half_width": 3.9199996079999803e-7,
+      "club": "Samsunspor A.Ş.",
       "squad_value_eur": null
     },
     {
@@ -503,13 +510,6 @@
       "champion_probability": 0.0,
       "ci95_half_width": 0.0,
       "club": "Gençlerbi̇rli̇ği̇",
-      "squad_value_eur": null
-    },
-    {
-      "champion_count": 0,
-      "champion_probability": 0.0,
-      "ci95_half_width": 0.0,
-      "club": "Samsunspor A.Ş.",
       "squad_value_eur": null
     },
     {
@@ -532,7 +532,7 @@
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.024,
+      "champion_probability": 0.0241,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 10000
     },
@@ -552,12 +552,12 @@
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.0469,
+      "champion_probability": 0.0423,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.8766,
+      "champion_probability": 0.8781,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 10000
     },
@@ -582,7 +582,7 @@
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.0002,
+      "champion_probability": 0.0,
       "club": "Kocaeli̇spor",
       "simulation_count": 10000
     },
@@ -592,7 +592,7 @@
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.0514,
+      "champion_probability": 0.0545,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 10000
     },
@@ -607,7 +607,7 @@
       "simulation_count": 10000
     },
     {
-      "champion_probability": 0.0,
+      "champion_probability": 0.0001,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 10000
     },
@@ -622,7 +622,7 @@
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.02588,
+      "champion_probability": 0.02434,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 50000
     },
@@ -642,12 +642,12 @@
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.0453,
+      "champion_probability": 0.04598,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.8721,
+      "champion_probability": 0.87178,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 50000
     },
@@ -667,12 +667,12 @@
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.00002,
+      "champion_probability": 0.00006,
       "club": "Kasimpaşa A.Ş.",
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.00004,
+      "champion_probability": 0.00002,
       "club": "Kocaeli̇spor",
       "simulation_count": 50000
     },
@@ -682,7 +682,7 @@
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.05548,
+      "champion_probability": 0.05658,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 50000
     },
@@ -697,12 +697,12 @@
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.00002,
+      "champion_probability": 0.00008,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 50000
     },
     {
-      "champion_probability": 0.001,
+      "champion_probability": 0.00102,
       "club": "Amed Sporti̇f Faali̇yetler",
       "simulation_count": 100000
     },
@@ -712,7 +712,7 @@
       "simulation_count": 100000
     },
     {
-      "champion_probability": 0.0254,
+      "champion_probability": 0.02412,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 100000
     },
@@ -732,12 +732,12 @@
       "simulation_count": 100000
     },
     {
-      "champion_probability": 0.04511,
+      "champion_probability": 0.04571,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 100000
     },
     {
-      "champion_probability": 0.87426,
+      "champion_probability": 0.87269,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 100000
     },
@@ -755,104 +755,104 @@
       "champion_probability": 0.0,
       "club": "Göztepe A.Ş.",
       "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.00002,
-      "club": "Kasimpaşa A.Ş.",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.00002,
-      "club": "Kocaeli̇spor",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Samsunspor A.Ş.",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.05416,
-      "club": "Trabzonspor A.Ş.",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Tümosan Konyaspor",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.00001,
-      "club": "Çaykur Ri̇zespor A.Ş.",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.00002,
-      "club": "İstanbul Başakşehi̇r FK",
-      "simulation_count": 100000
-    },
-    {
-      "champion_probability": 0.001006,
-      "club": "Amed Sporti̇f Faali̇yetler",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Arca Çorum FK",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.024926,
-      "club": "Beşi̇ktaş A.Ş.",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Corendon Alanyaspor",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Erzurumspor FK",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Eyüpspor",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.045658,
-      "club": "Fenerbahçe A.Ş.",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.873488,
-      "club": "Galatasaray A.Ş.",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 0.0,
-      "club": "Gençlerbi̇rli̇ği̇",
-      "simulation_count": 500000
-    },
-    {
-      "champion_probability": 4e-6,
-      "club": "Göztepe A.Ş.",
-      "simulation_count": 500000
     },
     {
       "champion_probability": 0.00005,
       "club": "Kasimpaşa A.Ş.",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.00001,
+      "club": "Kocaeli̇spor",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Samsunspor A.Ş.",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.05635,
+      "club": "Trabzonspor A.Ş.",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Tümosan Konyaspor",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Çaykur Ri̇zespor A.Ş.",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.00005,
+      "club": "İstanbul Başakşehi̇r FK",
+      "simulation_count": 100000
+    },
+    {
+      "champion_probability": 0.000996,
+      "club": "Amed Sporti̇f Faali̇yetler",
       "simulation_count": 500000
     },
     {
-      "champion_probability": 0.000014,
+      "champion_probability": 0.0,
+      "club": "Arca Çorum FK",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.024648,
+      "club": "Beşi̇ktaş A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Corendon Alanyaspor",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Erzurumspor FK",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Eyüpspor",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.045588,
+      "club": "Fenerbahçe A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.872996,
+      "club": "Galatasaray A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Gazi̇antep Futbol Kulübü A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.0,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 2e-6,
+      "club": "Göztepe A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 0.000042,
+      "club": "Kasimpaşa A.Ş.",
+      "simulation_count": 500000
+    },
+    {
+      "champion_probability": 8e-6,
       "club": "Kocaeli̇spor",
       "simulation_count": 500000
     },
@@ -862,7 +862,7 @@
       "simulation_count": 500000
     },
     {
-      "champion_probability": 0.054832,
+      "champion_probability": 0.055676,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 500000
     },
@@ -872,17 +872,17 @@
       "simulation_count": 500000
     },
     {
-      "champion_probability": 0.00001,
+      "champion_probability": 6e-6,
       "club": "Çaykur Ri̇zespor A.Ş.",
       "simulation_count": 500000
     },
     {
-      "champion_probability": 0.000012,
+      "champion_probability": 0.000038,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 500000
     },
     {
-      "champion_probability": 0.001005,
+      "champion_probability": 0.001014,
       "club": "Amed Sporti̇f Faali̇yetler",
       "simulation_count": 1000000
     },
@@ -892,7 +892,7 @@
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.024806,
+      "champion_probability": 0.024664,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 1000000
     },
@@ -912,12 +912,12 @@
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.045772,
+      "champion_probability": 0.045491,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.873209,
+      "champion_probability": 0.873013,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 1000000
     },
@@ -932,17 +932,17 @@
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 5e-6,
+      "champion_probability": 1e-6,
       "club": "Göztepe A.Ş.",
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.000051,
+      "champion_probability": 0.000039,
       "club": "Kasimpaşa A.Ş.",
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.000015,
+      "champion_probability": 9e-6,
       "club": "Kocaeli̇spor",
       "simulation_count": 1000000
     },
@@ -952,7 +952,7 @@
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.055115,
+      "champion_probability": 0.055737,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 1000000
     },
@@ -967,12 +967,12 @@
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.000017,
+      "champion_probability": 0.000027,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 1000000
     },
     {
-      "champion_probability": 0.0010015,
+      "champion_probability": 0.0009925,
       "club": "Amed Sporti̇f Faali̇yetler",
       "simulation_count": 2000000
     },
@@ -982,7 +982,7 @@
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.024592,
+      "champion_probability": 0.024693,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 2000000
     },
@@ -1002,12 +1002,12 @@
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.045662,
+      "champion_probability": 0.0454365,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.8733245,
+      "champion_probability": 0.8731265,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 2000000
     },
@@ -1027,12 +1027,12 @@
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.000043,
+      "champion_probability": 0.0000465,
       "club": "Kasimpaşa A.Ş.",
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.0000155,
+      "champion_probability": 0.000013,
       "club": "Kocaeli̇spor",
       "simulation_count": 2000000
     },
@@ -1042,7 +1042,7 @@
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.055332,
+      "champion_probability": 0.0556605,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 2000000
     },
@@ -1052,17 +1052,17 @@
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 6.5e-6,
+      "champion_probability": 5.5e-6,
       "club": "Çaykur Ri̇zespor A.Ş.",
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.000019,
+      "champion_probability": 0.000022,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 2000000
     },
     {
-      "champion_probability": 0.001004,
+      "champion_probability": 0.0009964,
       "club": "Amed Sporti̇f Faali̇yetler",
       "simulation_count": 5000000
     },
@@ -1072,7 +1072,7 @@
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.0246172,
+      "champion_probability": 0.0246704,
       "club": "Beşi̇ktaş A.Ş.",
       "simulation_count": 5000000
     },
@@ -1092,12 +1092,12 @@
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.045567,
+      "champion_probability": 0.0454306,
       "club": "Fenerbahçe A.Ş.",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.8731428,
+      "champion_probability": 0.8732214,
       "club": "Galatasaray A.Ş.",
       "simulation_count": 5000000
     },
@@ -1112,27 +1112,27 @@
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 5.2e-6,
+      "champion_probability": 4.4e-6,
       "club": "Göztepe A.Ş.",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.0000482,
+      "champion_probability": 0.000045,
       "club": "Kasimpaşa A.Ş.",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.000015,
+      "champion_probability": 0.000013,
       "club": "Kocaeli̇spor",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.0,
+      "champion_probability": 2e-7,
       "club": "Samsunspor A.Ş.",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.0555728,
+      "champion_probability": 0.055593,
       "club": "Trabzonspor A.Ş.",
       "simulation_count": 5000000
     },
@@ -1142,12 +1142,12 @@
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 5.2e-6,
+      "champion_probability": 4.2e-6,
       "club": "Çaykur Ri̇zespor A.Ş.",
       "simulation_count": 5000000
     },
     {
-      "champion_probability": 0.0000226,
+      "champion_probability": 0.0000214,
       "club": "İstanbul Başakşehi̇r FK",
       "simulation_count": 5000000
     }
@@ -1215,15 +1215,9 @@
     },
     {
       "club": "Arca Çorum FK",
-      "goals_against": 33,
-      "goals_for": 23,
+      "goals_against": 35,
+      "goals_for": 24,
       "points": 16
-    },
-    {
-      "club": "Samsunspor A.Ş.",
-      "goals_against": 36,
-      "goals_for": 19,
-      "points": 13
     },
     {
       "club": "Tümosan Konyaspor",
@@ -1238,22 +1232,28 @@
       "points": 16
     },
     {
+      "club": "Samsunspor A.Ş.",
+      "goals_against": 37,
+      "goals_for": 20,
+      "points": 14
+    },
+    {
+      "club": "Gençlerbi̇rli̇ği̇",
+      "goals_against": 27,
+      "goals_for": 17,
+      "points": 18
+    },
+    {
       "club": "Corendon Alanyaspor",
       "goals_against": 26,
       "goals_for": 14,
       "points": 14
     },
     {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "goals_against": 26,
-      "goals_for": 15,
-      "points": 15
-    },
-    {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "goals_against": 27,
-      "goals_for": 11,
-      "points": 8
+      "goals_against": 28,
+      "goals_for": 12,
+      "points": 9
     },
     {
       "club": "Eyüpspor",
@@ -1265,31 +1265,31 @@
   "expected_standings": [
     {
       "club": "Galatasaray A.Ş.",
-      "expected_goal_difference": 38.8460442,
-      "expected_points": 76.8663812,
-      "expected_position": 1.1614506,
+      "expected_goal_difference": 38.8459632,
+      "expected_points": 76.865933,
+      "expected_position": 1.1615902,
       "median_position": 1,
       "most_likely_position": 1,
       "position_17_probability": 0.0,
       "relegation_probability": 0.0,
-      "top_four_probability": 0.999452
+      "top_four_probability": 0.9994544000000001
     },
     {
       "club": "Trabzonspor A.Ş.",
-      "expected_goal_difference": 28.884095,
-      "expected_points": 65.3269156,
-      "expected_position": 2.9576054,
+      "expected_goal_difference": 28.8799344,
+      "expected_points": 65.3240332,
+      "expected_position": 2.9564178,
       "median_position": 3,
       "most_likely_position": 2,
       "position_17_probability": 0.0,
       "relegation_probability": 0.0,
-      "top_four_probability": 0.913844
+      "top_four_probability": 0.914268
     },
     {
       "club": "Fenerbahçe A.Ş.",
-      "expected_goal_difference": 44.202128,
-      "expected_points": 65.1542122,
-      "expected_position": 3.0273496,
+      "expected_goal_difference": 44.1973098,
+      "expected_points": 65.1543484,
+      "expected_position": 3.0265882,
       "median_position": 3,
       "most_likely_position": 2,
       "position_17_probability": 0.0,
@@ -1298,167 +1298,167 @@
     },
     {
       "club": "Beşi̇ktaş A.Ş.",
-      "expected_goal_difference": 26.0089294,
-      "expected_points": 62.735826,
-      "expected_position": 3.5173656,
+      "expected_goal_difference": 26.0110968,
+      "expected_points": 62.7392924,
+      "expected_position": 3.514983,
       "median_position": 3,
       "most_likely_position": 4,
       "position_17_probability": 0.0,
       "relegation_probability": 0.0,
-      "top_four_probability": 0.822864
+      "top_four_probability": 0.8234472
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "expected_goal_difference": 14.8621354,
-      "expected_points": 55.2140632,
-      "expected_position": 5.5171922,
+      "expected_goal_difference": 14.8589846,
+      "expected_points": 55.2119614,
+      "expected_position": 5.5040688,
       "median_position": 5,
       "most_likely_position": 5,
-      "position_17_probability": 8e-7,
-      "relegation_probability": 0.0000162,
-      "top_four_probability": 0.2329194
+      "position_17_probability": 4e-7,
+      "relegation_probability": 0.0000124,
+      "top_four_probability": 0.233011
     },
     {
       "club": "Kasimpaşa A.Ş.",
-      "expected_goal_difference": 1.8397406,
-      "expected_points": 49.600687,
-      "expected_position": 7.7386336,
+      "expected_goal_difference": 1.8371814,
+      "expected_points": 49.5995668,
+      "expected_position": 7.702605,
       "median_position": 7,
       "most_likely_position": 6,
-      "position_17_probability": 0.0001586,
-      "relegation_probability": 0.0014734000000000001,
-      "top_four_probability": 0.0422034
+      "position_17_probability": 0.0001676,
+      "relegation_probability": 0.0015082,
+      "top_four_probability": 0.0422996
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "expected_goal_difference": 3.8986162,
-      "expected_points": 48.4992186,
-      "expected_position": 8.1319556,
+      "expected_goal_difference": 3.8966788,
+      "expected_points": 48.4931026,
+      "expected_position": 8.0947032,
       "median_position": 8,
       "most_likely_position": 7,
-      "position_17_probability": 0.0004044,
-      "relegation_probability": 0.0032186,
-      "top_four_probability": 0.0299624
+      "position_17_probability": 0.0004246,
+      "relegation_probability": 0.0032832,
+      "top_four_probability": 0.029854000000000002
     },
     {
       "club": "Kocaeli̇spor",
-      "expected_goal_difference": -0.6127694,
-      "expected_points": 48.151908,
-      "expected_position": 8.3805352,
+      "expected_goal_difference": -0.6156888,
+      "expected_points": 48.1497038,
+      "expected_position": 8.338224,
       "median_position": 8,
       "most_likely_position": 7,
-      "position_17_probability": 0.0002626,
-      "relegation_probability": 0.0024956,
-      "top_four_probability": 0.0232476
+      "position_17_probability": 0.0002862,
+      "relegation_probability": 0.0026422,
+      "top_four_probability": 0.0231434
     },
     {
       "club": "Göztepe A.Ş.",
-      "expected_goal_difference": 2.2006286,
-      "expected_points": 46.8586166,
-      "expected_position": 8.8649338,
+      "expected_goal_difference": 2.1970314,
+      "expected_points": 46.860441,
+      "expected_position": 8.8185264,
       "median_position": 9,
       "most_likely_position": 8,
-      "position_17_probability": 0.0010844,
-      "relegation_probability": 0.0069526,
-      "top_four_probability": 0.0161632
+      "position_17_probability": 0.0011156,
+      "relegation_probability": 0.007243,
+      "top_four_probability": 0.0162132
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "expected_goal_difference": -4.6455282,
-      "expected_points": 45.9741222,
-      "expected_position": 9.4501996,
+      "expected_goal_difference": -4.6433744,
+      "expected_points": 45.9780752,
+      "expected_position": 9.399808,
       "median_position": 9,
       "most_likely_position": 9,
-      "position_17_probability": 0.0021438,
-      "relegation_probability": 0.012836,
-      "top_four_probability": 0.0114658
+      "position_17_probability": 0.0022032,
+      "relegation_probability": 0.0130948,
+      "top_four_probability": 0.0114438
     },
     {
       "club": "Arca Çorum FK",
-      "expected_goal_difference": -11.3078958,
-      "expected_points": 41.272131,
-      "expected_position": 11.7845712,
-      "median_position": 12,
-      "most_likely_position": 12,
-      "position_17_probability": 0.0225294,
-      "relegation_probability": 0.0920696,
-      "top_four_probability": 0.0014164
-    },
-    {
-      "club": "Samsunspor A.Ş.",
-      "expected_goal_difference": -16.7592586,
-      "expected_points": 39.3517112,
-      "expected_position": 12.804639400000001,
+      "expected_goal_difference": -12.2227966,
+      "expected_points": 39.9625028,
+      "expected_position": 12.3636988,
       "median_position": 13,
-      "most_likely_position": 14,
-      "position_17_probability": 0.0463718,
-      "relegation_probability": 0.1643678,
-      "top_four_probability": 0.0004132
+      "most_likely_position": 13,
+      "position_17_probability": 0.0338086,
+      "relegation_probability": 0.129396,
+      "top_four_probability": 0.000541
     },
     {
       "club": "Tümosan Konyaspor",
-      "expected_goal_difference": -12.4715942,
-      "expected_points": 38.965709,
-      "expected_position": 12.8697558,
+      "expected_goal_difference": -12.469422,
+      "expected_points": 38.964012,
+      "expected_position": 12.8416148,
       "median_position": 13,
       "most_likely_position": 14,
-      "position_17_probability": 0.0430146,
-      "relegation_probability": 0.1625654,
-      "top_four_probability": 0.0002988
+      "position_17_probability": 0.0450734,
+      "relegation_probability": 0.1672572,
+      "top_four_probability": 0.0003012
     },
     {
       "club": "Erzurumspor FK",
-      "expected_goal_difference": -14.74988,
-      "expected_points": 39.0114774,
-      "expected_position": 12.913714800000001,
+      "expected_goal_difference": -14.737306,
+      "expected_points": 39.0162808,
+      "expected_position": 12.882807999999999,
       "median_position": 13,
       "most_likely_position": 14,
-      "position_17_probability": 0.0446208,
-      "relegation_probability": 0.1667056,
-      "top_four_probability": 0.0002976
+      "position_17_probability": 0.0463018,
+      "relegation_probability": 0.1706258,
+      "top_four_probability": 0.00031180000000000004
     },
     {
-      "club": "Corendon Alanyaspor",
-      "expected_goal_difference": -14.710067,
-      "expected_points": 36.8671818,
-      "expected_position": 13.8161212,
-      "median_position": 14,
-      "most_likely_position": 16,
-      "position_17_probability": 0.0818856,
-      "relegation_probability": 0.2777748,
-      "top_four_probability": 0.0000774
+      "club": "Samsunspor A.Ş.",
+      "expected_goal_difference": -17.5242212,
+      "expected_points": 38.4615322,
+      "expected_position": 13.1944652,
+      "median_position": 13,
+      "most_likely_position": 15,
+      "position_17_probability": 0.0580042,
+      "relegation_probability": 0.2053804,
+      "top_four_probability": 0.0001896
     },
     {
       "club": "Gençlerbi̇rli̇ği̇",
-      "expected_goal_difference": -17.1510418,
-      "expected_points": 36.7477546,
-      "expected_position": 13.9198998,
+      "expected_goal_difference": -16.2368756,
+      "expected_points": 38.3200742,
+      "expected_position": 13.2377812,
+      "median_position": 14,
+      "most_likely_position": 15,
+      "position_17_probability": 0.0549508,
+      "relegation_probability": 0.20327699999999999,
+      "top_four_probability": 0.0001732
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "expected_goal_difference": -14.7097372,
+      "expected_points": 36.8700824,
+      "expected_position": 13.7980418,
       "median_position": 14,
       "most_likely_position": 16,
-      "position_17_probability": 0.0897234,
-      "relegation_probability": 0.3009148,
-      "top_four_probability": 0.00009460000000000001
+      "position_17_probability": 0.0850422,
+      "relegation_probability": 0.284037,
+      "top_four_probability": 0.00006819999999999999
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "expected_goal_difference": -25.8086292,
-      "expected_points": 28.3756546,
-      "expected_position": 16.7284876,
+      "expected_goal_difference": -25.0359932,
+      "expected_points": 28.5164286,
+      "expected_position": 16.7313108,
       "median_position": 17,
       "most_likely_position": 17,
-      "position_17_probability": 0.4106672,
-      "relegation_probability": 0.856935,
-      "top_four_probability": 0.0
+      "position_17_probability": 0.4211294,
+      "relegation_probability": 0.8592405999999999,
+      "top_four_probability": 2e-7
     },
     {
       "club": "Eyüpspor",
-      "expected_goal_difference": -42.5256532,
-      "expected_points": 24.8834748,
-      "expected_position": 17.415588999999997,
+      "expected_goal_difference": -42.5287654,
+      "expected_points": 24.8781814,
+      "expected_position": 17.4327648,
       "median_position": 18,
       "most_likely_position": 18,
-      "position_17_probability": 0.2571326,
-      "relegation_probability": 0.9516745999999999,
+      "position_17_probability": 0.251492,
+      "relegation_probability": 0.9530022,
       "top_four_probability": 0.0
     }
   ],
@@ -2284,16 +2284,6 @@
       "predicted": true
     },
     {
-      "away_expected_goals": 1.368805488164559,
-      "away_team": "Arca Çorum FK",
-      "away_win_probability": 0.34949198369676393,
-      "draw_probability": 0.26330549879171206,
-      "home_expected_goals": 1.4522522813976655,
-      "home_team": "Gençlerbi̇rli̇ği̇",
-      "home_win_probability": 0.3872025175115239,
-      "predicted": true
-    },
-    {
       "away_expected_goals": 1.6517422878661594,
       "away_team": "Beşi̇ktaş A.Ş.",
       "away_win_probability": 0.49643741160692584,
@@ -2714,16 +2704,6 @@
       "predicted": true
     },
     {
-      "away_expected_goals": 0.9936442342223587,
-      "away_team": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "away_win_probability": 0.20559762404567025,
-      "draw_probability": 0.24494034710864596,
-      "home_expected_goals": 1.7655017842229375,
-      "home_team": "Samsunspor A.Ş.",
-      "home_win_probability": 0.5494620288456838,
-      "predicted": true
-    },
-    {
       "away_expected_goals": 1.1244237666716634,
       "away_team": "Kasimpaşa A.Ş.",
       "away_win_probability": 0.262698818055045,
@@ -3125,9 +3105,9 @@
     }
   ],
   "freshness": {
-    "generated_at": "2026-12-20T12:07:35.015063+00:00",
-    "latest_match_date": "2026-12-19",
-    "match_snapshot_at": "2026-12-20T12:07:34.710687+00:00",
+    "generated_at": "2026-12-20T17:18:51.731003+00:00",
+    "latest_match_date": "2026-12-20",
+    "match_snapshot_at": "2026-12-20T17:18:51.284006+00:00",
     "source_notes": [
       "Official TFF fixture snapshot passed structural validation.",
       "Market values were not used; all 18 clubs came from TFF."
@@ -3146,8 +3126,8 @@
       2000000,
       5000000
     ],
-    "completed_fixture_count": 140,
-    "fixture_count": 166,
+    "completed_fixture_count": 142,
+    "fixture_count": 164,
     "model_input_mode": "official-results-only",
     "model_version": "0.1.0",
     "season": "2026-27",
@@ -14777,105 +14757,105 @@
   "positions": [
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 5020,
+      "count": 4982,
       "position": 1,
-      "probability": 0.001004
+      "probability": 0.0009964
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 105885,
+      "count": 105639,
       "position": 2,
-      "probability": 0.021177
+      "probability": 0.0211278
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 303223,
+      "count": 303169,
       "position": 3,
-      "probability": 0.0606446
+      "probability": 0.0606338
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 750469,
+      "count": 751265,
       "position": 4,
-      "probability": 0.1500938
+      "probability": 0.150253
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 1779958,
+      "count": 1788878,
       "position": 5,
-      "probability": 0.3559916
+      "probability": 0.3577756
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 948100,
+      "count": 953315,
       "position": 6,
-      "probability": 0.18962
+      "probability": 0.190663
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 520797,
+      "count": 519593,
       "position": 7,
-      "probability": 0.1041594
+      "probability": 0.1039186
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 289372,
+      "count": 287978,
       "position": 8,
-      "probability": 0.0578744
+      "probability": 0.0575956
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 157119,
+      "count": 153655,
       "position": 9,
-      "probability": 0.0314238
+      "probability": 0.030731
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 79990,
+      "count": 76380,
       "position": 10,
-      "probability": 0.015998
+      "probability": 0.015276
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 36968,
+      "count": 34021,
       "position": 11,
-      "probability": 0.0073936
+      "probability": 0.0068042
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 15173,
+      "count": 13930,
       "position": 12,
-      "probability": 0.0030346
+      "probability": 0.002786
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 5596,
+      "count": 5090,
       "position": 13,
-      "probability": 0.0011192
+      "probability": 0.001018
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 1797,
+      "count": 1633,
       "position": 14,
-      "probability": 0.0003594
+      "probability": 0.0003266
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 452,
+      "count": 410,
       "position": 15,
-      "probability": 0.0000904
+      "probability": 0.000082
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 77,
+      "count": 60,
       "position": 16,
-      "probability": 0.0000154
+      "probability": 0.000012
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
-      "count": 4,
+      "count": 2,
       "position": 17,
-      "probability": 8e-7
+      "probability": 4e-7
     },
     {
       "club": "Amed Sporti̇f Faali̇yetler",
@@ -14891,635 +14871,635 @@
     },
     {
       "club": "Arca Çorum FK",
-      "count": 108,
-      "position": 2,
-      "probability": 0.0000216
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 878,
-      "position": 3,
-      "probability": 0.0001756
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 6096,
-      "position": 4,
-      "probability": 0.0012192
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 40457,
-      "position": 5,
-      "probability": 0.0080914
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 113080,
-      "position": 6,
-      "probability": 0.022616
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 199657,
-      "position": 7,
-      "probability": 0.0399314
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 299976,
-      "position": 8,
-      "probability": 0.0599952
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 413599,
-      "position": 9,
-      "probability": 0.0827198
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 534188,
-      "position": 10,
-      "probability": 0.1068376
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 639681,
-      "position": 11,
-      "probability": 0.1279362
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 659984,
-      "position": 12,
-      "probability": 0.1319968
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 624010,
-      "position": 13,
-      "probability": 0.124802
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 553351,
-      "position": 14,
-      "probability": 0.1106702
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 454587,
-      "position": 15,
-      "probability": 0.0909174
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 327293,
-      "position": 16,
-      "probability": 0.0654586
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 112647,
-      "position": 17,
-      "probability": 0.0225294
-    },
-    {
-      "club": "Arca Çorum FK",
-      "count": 20408,
-      "position": 18,
-      "probability": 0.0040816
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 123086,
-      "position": 1,
-      "probability": 0.0246172
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 1011013,
-      "position": 2,
-      "probability": 0.2022026
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 1393938,
-      "position": 3,
-      "probability": 0.2787876
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 1586283,
-      "position": 4,
-      "probability": 0.3172566
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 583424,
-      "position": 5,
-      "probability": 0.1166848
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 188436,
-      "position": 6,
-      "probability": 0.0376872
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 69245,
-      "position": 7,
-      "probability": 0.013849
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 27530,
-      "position": 8,
-      "probability": 0.005506
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 10968,
-      "position": 9,
-      "probability": 0.0021936
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 4209,
-      "position": 10,
-      "probability": 0.0008418
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 1313,
-      "position": 11,
-      "probability": 0.0002626
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 408,
-      "position": 12,
-      "probability": 0.0000816
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 123,
-      "position": 13,
-      "probability": 0.0000246
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 21,
-      "position": 14,
-      "probability": 4.2e-6
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 3,
-      "position": 15,
-      "probability": 6e-7
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 0,
-      "position": 16,
-      "probability": 0.0
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 0,
-      "position": 17,
-      "probability": 0.0
-    },
-    {
-      "club": "Beşi̇ktaş A.Ş.",
-      "count": 0,
-      "position": 18,
-      "probability": 0.0
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 0,
-      "position": 1,
-      "probability": 0.0
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 1,
-      "position": 2,
-      "probability": 2e-7
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 30,
-      "position": 3,
-      "probability": 6e-6
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 356,
-      "position": 4,
-      "probability": 0.0000712
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 3846,
-      "position": 5,
-      "probability": 0.0007692
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 16708,
-      "position": 6,
-      "probability": 0.0033416
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 40676,
-      "position": 7,
-      "probability": 0.0081352
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 79433,
-      "position": 8,
-      "probability": 0.0158866
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 138561,
-      "position": 9,
-      "probability": 0.0277122
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 226287,
-      "position": 10,
-      "probability": 0.0452574
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 348266,
-      "position": 11,
-      "probability": 0.0696532
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 490467,
-      "position": 12,
-      "probability": 0.0980934
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 633525,
-      "position": 13,
-      "probability": 0.126705
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 765106,
-      "position": 14,
-      "probability": 0.1530212
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 867864,
-      "position": 15,
-      "probability": 0.1735728
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 871303,
-      "position": 16,
-      "probability": 0.1742606
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 409428,
-      "position": 17,
-      "probability": 0.0818856
-    },
-    {
-      "club": "Corendon Alanyaspor",
-      "count": 108143,
-      "position": 18,
-      "probability": 0.0216286
-    },
-    {
-      "club": "Erzurumspor FK",
-      "count": 0,
-      "position": 1,
-      "probability": 0.0
-    },
-    {
-      "club": "Erzurumspor FK",
       "count": 19,
       "position": 2,
       "probability": 3.8e-6
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 159,
+      "club": "Arca Çorum FK",
+      "count": 301,
       "position": 3,
-      "probability": 0.0000318
+      "probability": 0.0000602
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 1310,
+      "club": "Arca Çorum FK",
+      "count": 2385,
       "position": 4,
-      "probability": 0.000262
+      "probability": 0.000477
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 11569,
+      "club": "Arca Çorum FK",
+      "count": 20639,
       "position": 5,
-      "probability": 0.0023138
+      "probability": 0.0041278
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 41082,
+      "club": "Arca Çorum FK",
+      "count": 66622,
       "position": 6,
-      "probability": 0.0082164
+      "probability": 0.0133244
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 87085,
+      "club": "Arca Çorum FK",
+      "count": 133376,
       "position": 7,
-      "probability": 0.017417
+      "probability": 0.0266752
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 153605,
+      "club": "Arca Çorum FK",
+      "count": 220868,
       "position": 8,
-      "probability": 0.030721
+      "probability": 0.0441736
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 241991,
+      "club": "Arca Çorum FK",
+      "count": 331054,
       "position": 9,
-      "probability": 0.0483982
+      "probability": 0.0662108
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 361376,
+      "club": "Arca Çorum FK",
+      "count": 462252,
       "position": 10,
-      "probability": 0.0722752
+      "probability": 0.0924504
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 501671,
+      "club": "Arca Çorum FK",
+      "count": 595775,
       "position": 11,
-      "probability": 0.1003342
+      "probability": 0.119155
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 629318,
+      "club": "Arca Çorum FK",
+      "count": 657977,
       "position": 12,
-      "probability": 0.1258636
+      "probability": 0.1315954
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 708564,
+      "club": "Arca Çorum FK",
+      "count": 664198,
       "position": 13,
-      "probability": 0.1417128
+      "probability": 0.1328396
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 733908,
+      "club": "Arca Çorum FK",
+      "count": 631884,
       "position": 14,
-      "probability": 0.1467816
+      "probability": 0.1263768
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 694815,
+      "club": "Arca Çorum FK",
+      "count": 565670,
       "position": 15,
-      "probability": 0.138963
+      "probability": 0.113134
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 565249,
+      "club": "Arca Çorum FK",
+      "count": 444671,
       "position": 16,
-      "probability": 0.1130498
+      "probability": 0.0889342
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 223104,
+      "club": "Arca Çorum FK",
+      "count": 169043,
       "position": 17,
-      "probability": 0.0446208
+      "probability": 0.0338086
     },
     {
-      "club": "Erzurumspor FK",
-      "count": 45175,
+      "club": "Arca Çorum FK",
+      "count": 33266,
       "position": 18,
-      "probability": 0.009035
+      "probability": 0.0066532
     },
     {
-      "club": "Eyüpspor",
-      "count": 0,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 123352,
       "position": 1,
-      "probability": 0.0
+      "probability": 0.0246704
     },
     {
-      "club": "Eyüpspor",
-      "count": 0,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 1011361,
       "position": 2,
-      "probability": 0.0
+      "probability": 0.2022722
     },
     {
-      "club": "Eyüpspor",
-      "count": 0,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 1393797,
       "position": 3,
-      "probability": 0.0
+      "probability": 0.2787594
     },
     {
-      "club": "Eyüpspor",
-      "count": 0,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 1588726,
       "position": 4,
-      "probability": 0.0
+      "probability": 0.3177452
     },
     {
-      "club": "Eyüpspor",
-      "count": 0,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 584155,
       "position": 5,
-      "probability": 0.0
+      "probability": 0.116831
     },
     {
-      "club": "Eyüpspor",
-      "count": 1,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 186530,
       "position": 6,
-      "probability": 2e-7
+      "probability": 0.037306
     },
     {
-      "club": "Eyüpspor",
-      "count": 34,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 68614,
       "position": 7,
+      "probability": 0.0137228
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 27125,
+      "position": 8,
+      "probability": 0.005425
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 10630,
+      "position": 9,
+      "probability": 0.002126
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 3905,
+      "position": 10,
+      "probability": 0.000781
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 1279,
+      "position": 11,
+      "probability": 0.0002558
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 384,
+      "position": 12,
+      "probability": 0.0000768
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 100,
+      "position": 13,
+      "probability": 0.00002
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 34,
+      "position": 14,
       "probability": 6.8e-6
     },
     {
-      "club": "Eyüpspor",
-      "count": 142,
-      "position": 8,
-      "probability": 0.0000284
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 378,
-      "position": 9,
-      "probability": 0.0000756
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 1336,
-      "position": 10,
-      "probability": 0.0002672
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 3550,
-      "position": 11,
-      "probability": 0.00071
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 9700,
-      "position": 12,
-      "probability": 0.00194
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 23947,
-      "position": 13,
-      "probability": 0.0047894
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 58442,
-      "position": 14,
-      "probability": 0.0116884
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 144097,
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 8,
       "position": 15,
-      "probability": 0.0288194
+      "probability": 1.6e-6
     },
     {
-      "club": "Eyüpspor",
-      "count": 375826,
-      "position": 16,
-      "probability": 0.0751652
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 1285663,
-      "position": 17,
-      "probability": 0.2571326
-    },
-    {
-      "club": "Eyüpspor",
-      "count": 3096884,
-      "position": 18,
-      "probability": 0.6193768
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 227835,
-      "position": 1,
-      "probability": 0.045567
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 1633527,
-      "position": 2,
-      "probability": 0.3267054
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 1558920,
-      "position": 3,
-      "probability": 0.311784
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 1106119,
-      "position": 4,
-      "probability": 0.2212238
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 350927,
-      "position": 5,
-      "probability": 0.0701854
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 88013,
-      "position": 6,
-      "probability": 0.0176026
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 24166,
-      "position": 7,
-      "probability": 0.0048332
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 7176,
-      "position": 8,
-      "probability": 0.0014352
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 2248,
-      "position": 9,
-      "probability": 0.0004496
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 765,
-      "position": 10,
-      "probability": 0.000153
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 211,
-      "position": 11,
-      "probability": 0.0000422
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 75,
-      "position": 12,
-      "probability": 0.000015
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 15,
-      "position": 13,
-      "probability": 3e-6
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 3,
-      "position": 14,
-      "probability": 6e-7
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
-      "count": 0,
-      "position": 15,
-      "probability": 0.0
-    },
-    {
-      "club": "Fenerbahçe A.Ş.",
+      "club": "Beşi̇ktaş A.Ş.",
       "count": 0,
       "position": 16,
       "probability": 0.0
     },
     {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 0,
+      "position": 17,
+      "probability": 0.0
+    },
+    {
+      "club": "Beşi̇ktaş A.Ş.",
+      "count": 0,
+      "position": 18,
+      "probability": 0.0
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 0,
+      "position": 1,
+      "probability": 0.0
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 1,
+      "position": 2,
+      "probability": 2e-7
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 23,
+      "position": 3,
+      "probability": 4.6e-6
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 317,
+      "position": 4,
+      "probability": 0.0000634
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 3973,
+      "position": 5,
+      "probability": 0.0007946
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 17133,
+      "position": 6,
+      "probability": 0.0034266
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 42177,
+      "position": 7,
+      "probability": 0.0084354
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 82433,
+      "position": 8,
+      "probability": 0.0164866
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 145428,
+      "position": 9,
+      "probability": 0.0290856
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 236598,
+      "position": 10,
+      "probability": 0.0473196
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 361904,
+      "position": 11,
+      "probability": 0.0723808
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 494276,
+      "position": 12,
+      "probability": 0.0988552
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 621229,
+      "position": 13,
+      "probability": 0.1242458
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 738115,
+      "position": 14,
+      "probability": 0.147623
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 836208,
+      "position": 15,
+      "probability": 0.1672416
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 883205,
+      "position": 16,
+      "probability": 0.176641
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 425211,
+      "position": 17,
+      "probability": 0.0850422
+    },
+    {
+      "club": "Corendon Alanyaspor",
+      "count": 111769,
+      "position": 18,
+      "probability": 0.0223538
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 0,
+      "position": 1,
+      "probability": 0.0
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 11,
+      "position": 2,
+      "probability": 2.2e-6
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 138,
+      "position": 3,
+      "probability": 0.0000276
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 1410,
+      "position": 4,
+      "probability": 0.000282
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 11696,
+      "position": 5,
+      "probability": 0.0023392
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 41699,
+      "position": 6,
+      "probability": 0.0083398
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 89971,
+      "position": 7,
+      "probability": 0.0179942
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 158713,
+      "position": 8,
+      "probability": 0.0317426
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 252553,
+      "position": 9,
+      "probability": 0.0505106
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 375948,
+      "position": 10,
+      "probability": 0.0751896
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 518008,
+      "position": 11,
+      "probability": 0.1036016
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 624948,
+      "position": 12,
+      "probability": 0.1249896
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 688688,
+      "position": 13,
+      "probability": 0.1377376
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 706373,
+      "position": 14,
+      "probability": 0.1412746
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 676715,
+      "position": 15,
+      "probability": 0.135343
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 573918,
+      "position": 16,
+      "probability": 0.1147836
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 231509,
+      "position": 17,
+      "probability": 0.0463018
+    },
+    {
+      "club": "Erzurumspor FK",
+      "count": 47702,
+      "position": 18,
+      "probability": 0.0095404
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 0,
+      "position": 1,
+      "probability": 0.0
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 0,
+      "position": 2,
+      "probability": 0.0
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 0,
+      "position": 3,
+      "probability": 0.0
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 0,
+      "position": 4,
+      "probability": 0.0
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 0,
+      "position": 5,
+      "probability": 0.0
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 7,
+      "position": 6,
+      "probability": 1.4e-6
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 38,
+      "position": 7,
+      "probability": 7.6e-6
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 131,
+      "position": 8,
+      "probability": 0.0000262
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 414,
+      "position": 9,
+      "probability": 0.0000828
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 1389,
+      "position": 10,
+      "probability": 0.0002778
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 3859,
+      "position": 11,
+      "probability": 0.0007718
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 9868,
+      "position": 12,
+      "probability": 0.0019736
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 24140,
+      "position": 13,
+      "probability": 0.004828
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 57702,
+      "position": 14,
+      "probability": 0.0115404
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 137441,
+      "position": 15,
+      "probability": 0.0274882
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 356007,
+      "position": 16,
+      "probability": 0.0712014
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 1257460,
+      "position": 17,
+      "probability": 0.251492
+    },
+    {
+      "club": "Eyüpspor",
+      "count": 3151544,
+      "position": 18,
+      "probability": 0.6303088
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 227153,
+      "position": 1,
+      "probability": 0.0454306
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 1635557,
+      "position": 2,
+      "probability": 0.3271114
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 1559361,
+      "position": 3,
+      "probability": 0.3118722
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 1104330,
+      "position": 4,
+      "probability": 0.220866
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 351429,
+      "position": 5,
+      "probability": 0.0702858
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 87756,
+      "position": 6,
+      "probability": 0.0175512
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 24114,
+      "position": 7,
+      "probability": 0.0048228
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 7171,
+      "position": 8,
+      "probability": 0.0014342
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 2219,
+      "position": 9,
+      "probability": 0.0004438
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 659,
+      "position": 10,
+      "probability": 0.0001318
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 177,
+      "position": 11,
+      "probability": 0.0000354
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 54,
+      "position": 12,
+      "probability": 0.0000108
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 13,
+      "position": 13,
+      "probability": 2.6e-6
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 6,
+      "position": 14,
+      "probability": 1.2e-6
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 1,
+      "position": 15,
+      "probability": 2e-7
+    },
+    {
+      "club": "Fenerbahçe A.Ş.",
+      "count": 0,
+      "position": 16,
+      "probability": 0.0
+    },
+    {
       "club": "Fenerbahçe A.Ş.",
       "count": 0,
       "position": 17,
@@ -15533,45 +15513,45 @@
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 4365714,
+      "count": 4366107,
       "position": 1,
-      "probability": 0.8731428
+      "probability": 0.8732214
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 492630,
+      "count": 491640,
       "position": 2,
-      "probability": 0.098526
+      "probability": 0.098328
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 113342,
+      "count": 113417,
       "position": 3,
-      "probability": 0.0226684
+      "probability": 0.0226834
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 25574,
+      "count": 26108,
       "position": 4,
-      "probability": 0.0051148
+      "probability": 0.0052216
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 2514,
+      "count": 2507,
       "position": 5,
-      "probability": 0.0005028
+      "probability": 0.0005014
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 197,
+      "count": 203,
       "position": 6,
-      "probability": 0.0000394
+      "probability": 0.0000406
     },
     {
       "club": "Galatasaray A.Ş.",
-      "count": 27,
+      "count": 16,
       "position": 7,
-      "probability": 5.4e-6
+      "probability": 3.2e-6
     },
     {
       "club": "Galatasaray A.Ş.",
@@ -15659,711 +15639,711 @@
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 0,
+      "count": 1,
       "position": 4,
-      "probability": 0.0
+      "probability": 2e-7
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 18,
+      "count": 12,
       "position": 5,
-      "probability": 3.6e-6
+      "probability": 2.4e-6
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 177,
+      "count": 102,
       "position": 6,
-      "probability": 0.0000354
+      "probability": 0.0000204
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 591,
+      "count": 532,
       "position": 7,
-      "probability": 0.0001182
+      "probability": 0.0001064
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 1795,
+      "count": 1570,
       "position": 8,
-      "probability": 0.000359
+      "probability": 0.000314
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 4532,
+      "count": 4247,
       "position": 9,
-      "probability": 0.0009064
+      "probability": 0.0008494
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 11104,
+      "count": 10758,
       "position": 10,
-      "probability": 0.0022208
+      "probability": 0.0021516
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 24754,
+      "count": 24852,
       "position": 11,
-      "probability": 0.0049508
+      "probability": 0.0049704
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 51140,
+      "count": 50666,
       "position": 12,
-      "probability": 0.010228
+      "probability": 0.0101332
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 97135,
+      "count": 96146,
       "position": 13,
-      "probability": 0.019427
+      "probability": 0.0192292
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 181089,
+      "count": 178289,
       "position": 14,
-      "probability": 0.0362178
+      "probability": 0.0356578
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 342990,
+      "count": 336622,
       "position": 15,
-      "probability": 0.068598
+      "probability": 0.0673244
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 714339,
+      "count": 704427,
       "position": 16,
-      "probability": 0.1428678
+      "probability": 0.1408854
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 2053336,
+      "count": 2105647,
       "position": 17,
-      "probability": 0.4106672
+      "probability": 0.4211294
     },
     {
       "club": "Gazi̇antep Futbol Kulübü A.Ş.",
-      "count": 1517000,
+      "count": 1486129,
       "position": 18,
-      "probability": 0.3034
+      "probability": 0.2972258
     },
     {
       "club": "Gençlerbi̇rli̇ği̇",
-      "count": 0,
-      "position": 1,
-      "probability": 0.0
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 4,
-      "position": 2,
-      "probability": 8e-7
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 39,
-      "position": 3,
-      "probability": 7.8e-6
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 430,
-      "position": 4,
-      "probability": 0.000086
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 4256,
-      "position": 5,
-      "probability": 0.0008512
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 16644,
-      "position": 6,
-      "probability": 0.0033288
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 39860,
-      "position": 7,
-      "probability": 0.007972
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 76743,
-      "position": 8,
-      "probability": 0.0153486
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 132770,
-      "position": 9,
-      "probability": 0.026554
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 215769,
-      "position": 10,
-      "probability": 0.0431538
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 329608,
-      "position": 11,
-      "probability": 0.0659216
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 460963,
-      "position": 12,
-      "probability": 0.0921926
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 601824,
-      "position": 13,
-      "probability": 0.1203648
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 743205,
-      "position": 14,
-      "probability": 0.148641
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 873311,
-      "position": 15,
-      "probability": 0.1746622
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 944140,
-      "position": 16,
-      "probability": 0.188828
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 448617,
-      "position": 17,
-      "probability": 0.0897234
-    },
-    {
-      "club": "Gençlerbi̇rli̇ği̇",
-      "count": 111817,
-      "position": 18,
-      "probability": 0.0223634
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 26,
-      "position": 1,
-      "probability": 5.2e-6
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 2207,
-      "position": 2,
-      "probability": 0.0004414
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 13479,
-      "position": 3,
-      "probability": 0.0026958
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 65104,
-      "position": 4,
-      "probability": 0.0130208
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 282600,
-      "position": 5,
-      "probability": 0.05652
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 571867,
-      "position": 6,
-      "probability": 0.1143734
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 711012,
-      "position": 7,
-      "probability": 0.1422024
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 753025,
-      "position": 8,
-      "probability": 0.150605
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 718920,
-      "position": 9,
-      "probability": 0.143784
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 619762,
-      "position": 10,
-      "probability": 0.1239524
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 474776,
-      "position": 11,
-      "probability": 0.0949552
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 332990,
-      "position": 12,
-      "probability": 0.066598
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 217466,
-      "position": 13,
-      "probability": 0.0434932
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 132151,
-      "position": 14,
-      "probability": 0.0264302
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 69852,
-      "position": 15,
-      "probability": 0.0139704
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 28845,
-      "position": 16,
-      "probability": 0.005769
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 5422,
-      "position": 17,
-      "probability": 0.0010844
-    },
-    {
-      "club": "Göztepe A.Ş.",
-      "count": 496,
-      "position": 18,
-      "probability": 0.0000992
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 241,
-      "position": 1,
-      "probability": 0.0000482
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 8832,
-      "position": 2,
-      "probability": 0.0017664
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 42045,
-      "position": 3,
-      "probability": 0.008409
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 159899,
-      "position": 4,
-      "probability": 0.0319798
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 572913,
-      "position": 5,
-      "probability": 0.1145826
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 926389,
-      "position": 6,
-      "probability": 0.1852778
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 871576,
-      "position": 7,
-      "probability": 0.1743152
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 743500,
-      "position": 8,
-      "probability": 0.1487
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 594076,
-      "position": 9,
-      "probability": 0.1188152
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 437890,
-      "position": 10,
-      "probability": 0.087578
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 290483,
-      "position": 11,
-      "probability": 0.0580966
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 175868,
-      "position": 12,
-      "probability": 0.0351736
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 98361,
-      "position": 13,
-      "probability": 0.0196722
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 49536,
-      "position": 14,
-      "probability": 0.0099072
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 21024,
-      "position": 15,
-      "probability": 0.0042048
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 6541,
-      "position": 16,
-      "probability": 0.0013082
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 793,
-      "position": 17,
-      "probability": 0.0001586
-    },
-    {
-      "club": "Kasimpaşa A.Ş.",
-      "count": 33,
-      "position": 18,
-      "probability": 6.6e-6
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 75,
-      "position": 1,
-      "probability": 0.000015
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 4169,
-      "position": 2,
-      "probability": 0.0008338
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 21123,
-      "position": 3,
-      "probability": 0.0042246
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 90871,
-      "position": 4,
-      "probability": 0.0181742
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 368055,
-      "position": 5,
-      "probability": 0.073611
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 692402,
-      "position": 6,
-      "probability": 0.1384804
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 800259,
-      "position": 7,
-      "probability": 0.1600518
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 795313,
-      "position": 8,
-      "probability": 0.1590626
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 713445,
-      "position": 9,
-      "probability": 0.142689
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 573806,
-      "position": 10,
-      "probability": 0.1147612
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 403703,
-      "position": 11,
-      "probability": 0.0807406
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 258469,
-      "position": 12,
-      "probability": 0.0516938
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 151040,
-      "position": 13,
-      "probability": 0.030208
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 79489,
-      "position": 14,
-      "probability": 0.0158978
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 35303,
-      "position": 15,
-      "probability": 0.0070606
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 11111,
-      "position": 16,
-      "probability": 0.0022222
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 1313,
-      "position": 17,
-      "probability": 0.0002626
-    },
-    {
-      "club": "Kocaeli̇spor",
-      "count": 54,
-      "position": 18,
-      "probability": 0.0000108
-    },
-    {
-      "club": "Samsunspor A.Ş.",
       "count": 0,
       "position": 1,
       "probability": 0.0
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 13,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 5,
       "position": 2,
-      "probability": 2.6e-6
+      "probability": 1e-6
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 211,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 85,
       "position": 3,
-      "probability": 0.0000422
+      "probability": 0.000017
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 1842,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 776,
       "position": 4,
-      "probability": 0.0003684
+      "probability": 0.0001552
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 14954,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 7737,
       "position": 5,
-      "probability": 0.0029908
+      "probability": 0.0015474
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 49038,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 29232,
       "position": 6,
-      "probability": 0.0098076
+      "probability": 0.0058464
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 100964,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 65903,
       "position": 7,
-      "probability": 0.0201928
+      "probability": 0.0131806
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 171344,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 121936,
       "position": 8,
-      "probability": 0.0342688
+      "probability": 0.0243872
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 263841,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 203547,
       "position": 9,
-      "probability": 0.0527682
+      "probability": 0.0407094
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 380777,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 314544,
       "position": 10,
-      "probability": 0.0761554
+      "probability": 0.0629088
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 515529,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 453334,
       "position": 11,
-      "probability": 0.1031058
+      "probability": 0.0906668
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 628317,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 583113,
       "position": 12,
-      "probability": 0.1256634
+      "probability": 0.1166226
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 691856,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 685495,
       "position": 13,
-      "probability": 0.1383712
+      "probability": 0.137099
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 701940,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 750059,
       "position": 14,
-      "probability": 0.140388
+      "probability": 0.1500118
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 657535,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 767849,
       "position": 15,
-      "probability": 0.131507
+      "probability": 0.1535698
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 534923,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 688457,
       "position": 16,
-      "probability": 0.1069846
+      "probability": 0.1376914
     },
     {
-      "club": "Samsunspor A.Ş.",
-      "count": 231859,
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 274754,
       "position": 17,
-      "probability": 0.0463718
+      "probability": 0.0549508
+    },
+    {
+      "club": "Gençlerbi̇rli̇ği̇",
+      "count": 53174,
+      "position": 18,
+      "probability": 0.0106348
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 22,
+      "position": 1,
+      "probability": 4.4e-6
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 2147,
+      "position": 2,
+      "probability": 0.0004294
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 13421,
+      "position": 3,
+      "probability": 0.0026842
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 65476,
+      "position": 4,
+      "probability": 0.0130952
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 284975,
+      "position": 5,
+      "probability": 0.056995
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 580641,
+      "position": 6,
+      "probability": 0.1161282
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 725174,
+      "position": 7,
+      "probability": 0.1450348
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 767880,
+      "position": 8,
+      "probability": 0.153576
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 728355,
+      "position": 9,
+      "probability": 0.145671
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 618883,
+      "position": 10,
+      "probability": 0.1237766
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 458323,
+      "position": 11,
+      "probability": 0.0916646
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 317301,
+      "position": 12,
+      "probability": 0.0634602
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 206308,
+      "position": 13,
+      "probability": 0.0412616
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 126251,
+      "position": 14,
+      "probability": 0.0252502
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 68628,
+      "position": 15,
+      "probability": 0.0137256
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 30125,
+      "position": 16,
+      "probability": 0.006025
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 5578,
+      "position": 17,
+      "probability": 0.0011156
+    },
+    {
+      "club": "Göztepe A.Ş.",
+      "count": 512,
+      "position": 18,
+      "probability": 0.0001024
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 225,
+      "position": 1,
+      "probability": 0.000045
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 9071,
+      "position": 2,
+      "probability": 0.0018142
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 41830,
+      "position": 3,
+      "probability": 0.008366
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 160372,
+      "position": 4,
+      "probability": 0.0320744
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 577866,
+      "position": 5,
+      "probability": 0.1155732
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 935127,
+      "position": 6,
+      "probability": 0.1870254
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 883367,
+      "position": 7,
+      "probability": 0.1766734
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 751895,
+      "position": 8,
+      "probability": 0.150379
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 597054,
+      "position": 9,
+      "probability": 0.1194108
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 433134,
+      "position": 10,
+      "probability": 0.0866268
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 277291,
+      "position": 11,
+      "probability": 0.0554582
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 164753,
+      "position": 12,
+      "probability": 0.0329506
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 92369,
+      "position": 13,
+      "probability": 0.0184738
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 47154,
+      "position": 14,
+      "probability": 0.0094308
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 20951,
+      "position": 15,
+      "probability": 0.0041902
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 6661,
+      "position": 16,
+      "probability": 0.0013322
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 838,
+      "position": 17,
+      "probability": 0.0001676
+    },
+    {
+      "club": "Kasimpaşa A.Ş.",
+      "count": 42,
+      "position": 18,
+      "probability": 8.4e-6
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 65,
+      "position": 1,
+      "probability": 0.000013
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 4130,
+      "position": 2,
+      "probability": 0.000826
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 21197,
+      "position": 3,
+      "probability": 0.0042394
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 90325,
+      "position": 4,
+      "probability": 0.018065
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 370732,
+      "position": 5,
+      "probability": 0.0741464
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 702853,
+      "position": 6,
+      "probability": 0.1405706
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 812926,
+      "position": 7,
+      "probability": 0.1625852
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 809497,
+      "position": 8,
+      "probability": 0.1618994
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 721592,
+      "position": 9,
+      "probability": 0.1443184
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 569037,
+      "position": 10,
+      "probability": 0.1138074
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 387886,
+      "position": 11,
+      "probability": 0.0775772
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 243873,
+      "position": 12,
+      "probability": 0.0487746
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 142380,
+      "position": 13,
+      "probability": 0.028476
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 75577,
+      "position": 14,
+      "probability": 0.0151154
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 34719,
+      "position": 15,
+      "probability": 0.0069438
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 11711,
+      "position": 16,
+      "probability": 0.0023422
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 1431,
+      "position": 17,
+      "probability": 0.0002862
+    },
+    {
+      "club": "Kocaeli̇spor",
+      "count": 69,
+      "position": 18,
+      "probability": 0.0000138
     },
     {
       "club": "Samsunspor A.Ş.",
-      "count": 55057,
-      "position": 18,
-      "probability": 0.0110114
-    },
-    {
-      "club": "Trabzonspor A.Ş.",
-      "count": 277864,
+      "count": 1,
       "position": 1,
-      "probability": 0.0555728
+      "probability": 2e-7
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 1734821,
+      "club": "Samsunspor A.Ş.",
+      "count": 3,
       "position": 2,
-      "probability": 0.3469642
+      "probability": 6e-7
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 1515285,
+      "club": "Samsunspor A.Ş.",
+      "count": 81,
       "position": 3,
-      "probability": 0.303057
+      "probability": 0.0000162
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 1041250,
+      "club": "Samsunspor A.Ş.",
+      "count": 863,
       "position": 4,
-      "probability": 0.20825
+      "probability": 0.0001726
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 310820,
+      "club": "Samsunspor A.Ş.",
+      "count": 8566,
       "position": 5,
-      "probability": 0.062164
+      "probability": 0.0017132
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 82344,
+      "club": "Samsunspor A.Ş.",
+      "count": 31403,
       "position": 6,
-      "probability": 0.0164688
+      "probability": 0.0062806
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 25283,
+      "club": "Samsunspor A.Ş.",
+      "count": 70583,
       "position": 7,
-      "probability": 0.0050566
+      "probability": 0.0141166
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 8243,
+      "club": "Samsunspor A.Ş.",
+      "count": 130178,
       "position": 8,
-      "probability": 0.0016486
+      "probability": 0.0260356
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 2826,
+      "club": "Samsunspor A.Ş.",
+      "count": 213965,
       "position": 9,
-      "probability": 0.0005652
+      "probability": 0.042793
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 888,
+      "club": "Samsunspor A.Ş.",
+      "count": 327755,
       "position": 10,
-      "probability": 0.0001776
+      "probability": 0.065551
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 273,
+      "club": "Samsunspor A.Ş.",
+      "count": 467378,
       "position": 11,
-      "probability": 0.0000546
+      "probability": 0.0934756
     },
     {
-      "club": "Trabzonspor A.Ş.",
-      "count": 82,
+      "club": "Samsunspor A.Ş.",
+      "count": 586784,
       "position": 12,
-      "probability": 0.0000164
+      "probability": 0.1173568
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 674540,
+      "position": 13,
+      "probability": 0.134908
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 725673,
+      "position": 14,
+      "probability": 0.1451346
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 735325,
+      "position": 15,
+      "probability": 0.147065
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 668231,
+      "position": 16,
+      "probability": 0.1336462
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 290021,
+      "position": 17,
+      "probability": 0.0580042
+    },
+    {
+      "club": "Samsunspor A.Ş.",
+      "count": 68650,
+      "position": 18,
+      "probability": 0.01373
     },
     {
       "club": "Trabzonspor A.Ş.",
-      "count": 18,
+      "count": 277965,
+      "position": 1,
+      "probability": 0.055593
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 1733631,
+      "position": 2,
+      "probability": 0.3467262
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 1516335,
+      "position": 3,
+      "probability": 0.303267
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 1043409,
+      "position": 4,
+      "probability": 0.2086818
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 310747,
+      "position": 5,
+      "probability": 0.0621494
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 81730,
+      "position": 6,
+      "probability": 0.016346
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 24524,
+      "position": 7,
+      "probability": 0.0049048
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 7951,
+      "position": 8,
+      "probability": 0.0015902
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 2604,
+      "position": 9,
+      "probability": 0.0005208
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 821,
+      "position": 10,
+      "probability": 0.0001642
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 225,
+      "position": 11,
+      "probability": 0.000045
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 48,
+      "position": 12,
+      "probability": 9.6e-6
+    },
+    {
+      "club": "Trabzonspor A.Ş.",
+      "count": 7,
       "position": 13,
-      "probability": 3.6e-6
+      "probability": 1.4e-6
     },
     {
       "club": "Trabzonspor A.Ş.",
@@ -16403,219 +16383,219 @@
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 8,
+      "count": 7,
       "position": 2,
-      "probability": 1.6e-6
+      "probability": 1.4e-6
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 123,
+      "count": 172,
       "position": 3,
-      "probability": 0.0000246
+      "probability": 0.0000344
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 1363,
+      "count": 1327,
       "position": 4,
-      "probability": 0.0002726
+      "probability": 0.0002654
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 11721,
+      "count": 12106,
       "position": 5,
-      "probability": 0.0023442
+      "probability": 0.0024212
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 42101,
+      "count": 43435,
       "position": 6,
-      "probability": 0.0084202
+      "probability": 0.008687
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 90101,
+      "count": 92798,
       "position": 7,
-      "probability": 0.0180202
+      "probability": 0.0185596
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 157831,
+      "count": 163388,
       "position": 8,
-      "probability": 0.0315662
+      "probability": 0.0326776
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 249487,
+      "count": 259463,
       "position": 9,
-      "probability": 0.0498974
+      "probability": 0.0518926
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 370166,
+      "count": 383458,
       "position": 10,
-      "probability": 0.0740332
+      "probability": 0.0766916
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 511290,
+      "count": 527389,
       "position": 11,
-      "probability": 0.102258
+      "probability": 0.1054778
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 631069,
+      "count": 627276,
       "position": 12,
-      "probability": 0.1262138
+      "probability": 0.1254552
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 707542,
+      "count": 683187,
       "position": 13,
-      "probability": 0.1415084
+      "probability": 0.1366374
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 727269,
+      "count": 698916,
       "position": 14,
-      "probability": 0.1454538
+      "probability": 0.1397832
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 687102,
+      "count": 670792,
       "position": 15,
-      "probability": 0.1374204
+      "probability": 0.1341584
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 553920,
+      "count": 564924,
       "position": 16,
-      "probability": 0.110784
+      "probability": 0.1129848
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 215073,
+      "count": 225367,
       "position": 17,
-      "probability": 0.0430146
+      "probability": 0.0450734
     },
     {
       "club": "Tümosan Konyaspor",
-      "count": 43834,
+      "count": 45995,
       "position": 18,
-      "probability": 0.0087668
+      "probability": 0.009199
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 26,
+      "count": 21,
       "position": 1,
-      "probability": 5.2e-6
+      "probability": 4.2e-6
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 1502,
+      "count": 1517,
       "position": 2,
-      "probability": 0.0003004
+      "probability": 0.0003034
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 9610,
+      "count": 9353,
       "position": 3,
-      "probability": 0.001922
+      "probability": 0.0018706
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 46191,
+      "count": 46328,
       "position": 4,
-      "probability": 0.0092382
+      "probability": 0.0092656
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 202109,
+      "count": 203294,
       "position": 5,
-      "probability": 0.0404218
+      "probability": 0.0406588
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 422943,
+      "count": 430721,
       "position": 6,
-      "probability": 0.0845886
+      "probability": 0.0861442
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 575995,
+      "count": 588460,
       "position": 7,
-      "probability": 0.115199
+      "probability": 0.117692
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 669082,
+      "count": 685036,
       "position": 8,
-      "probability": 0.1338164
+      "probability": 0.1370072
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 711918,
+      "count": 726611,
       "position": 9,
-      "probability": 0.1423836
+      "probability": 0.1453222
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 684851,
+      "count": 691369,
       "position": 10,
-      "probability": 0.1369702
+      "probability": 0.1382738
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 569639,
+      "count": 553553,
       "position": 11,
-      "probability": 0.1139278
+      "probability": 0.1107106
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 429731,
+      "count": 410848,
       "position": 12,
-      "probability": 0.0859462
+      "probability": 0.0821696
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 301708,
+      "count": 286489,
       "position": 13,
-      "probability": 0.0603416
+      "probability": 0.0572978
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 196467,
+      "count": 189019,
       "position": 14,
-      "probability": 0.0392934
+      "probability": 0.0378038
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 114048,
+      "count": 111907,
       "position": 15,
-      "probability": 0.0228096
+      "probability": 0.0223814
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 52503,
+      "count": 53441,
       "position": 16,
-      "probability": 0.0105006
+      "probability": 0.0106882
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 10719,
+      "count": 11016,
       "position": 17,
-      "probability": 0.0021438
+      "probability": 0.0022032
     },
     {
       "club": "Çaykur Ri̇zespor A.Ş.",
-      "count": 958,
+      "count": 1017,
       "position": 18,
-      "probability": 0.0001916
+      "probability": 0.0002034
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 113,
+      "count": 107,
       "position": 1,
-      "probability": 0.0000226
+      "probability": 0.0000214
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
@@ -16625,99 +16605,99 @@
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 27595,
+      "count": 27320,
       "position": 3,
-      "probability": 0.005519
+      "probability": 0.005464
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 116843,
+      "count": 116582,
       "position": 4,
-      "probability": 0.0233686
+      "probability": 0.0233164
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 459859,
+      "count": 460688,
       "position": 5,
-      "probability": 0.0919718
+      "probability": 0.0921376
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 800478,
+      "count": 811491,
       "position": 6,
-      "probability": 0.1600956
+      "probability": 0.1622982
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 842672,
+      "count": 857834,
       "position": 7,
-      "probability": 0.1685344
+      "probability": 0.1715668
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 765888,
+      "count": 776248,
       "position": 8,
-      "probability": 0.1531776
+      "probability": 0.1552496
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 643321,
+      "count": 646609,
       "position": 9,
-      "probability": 0.1286642
+      "probability": 0.1293218
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 496836,
+      "count": 493110,
       "position": 10,
-      "probability": 0.0993672
+      "probability": 0.098622
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 348285,
+      "count": 334746,
       "position": 11,
-      "probability": 0.069657
+      "probability": 0.0669492
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 226246,
+      "count": 213901,
       "position": 12,
-      "probability": 0.0452492
+      "probability": 0.0427802
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 137270,
+      "count": 129621,
       "position": 13,
-      "probability": 0.027454
+      "probability": 0.0259242
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 76223,
+      "count": 73312,
       "position": 14,
-      "probability": 0.0152446
+      "probability": 0.0146624
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 37017,
+      "count": 36754,
       "position": 15,
-      "probability": 0.0074034
+      "probability": 0.0073508
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 13930,
+      "count": 14162,
       "position": 16,
-      "probability": 0.002786
+      "probability": 0.0028324
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 2022,
+      "count": 2123,
       "position": 17,
-      "probability": 0.0004044
+      "probability": 0.0004246
     },
     {
       "club": "İstanbul Başakşehi̇r FK",
-      "count": 141,
+      "count": 131,
       "position": 18,
-      "probability": 0.0000282
+      "probability": 0.0000262
     }
   ],
   "publication_history": [
@@ -22009,6 +21989,29 @@
         "Tümosan Konyaspor": 0.0,
         "Çaykur Ri̇zespor A.Ş.": 5.2e-6,
         "İstanbul Başakşehi̇r FK": 0.0000226
+      }
+    },
+    {
+      "generated_at": "2026-12-20T17:18:51.731003+00:00",
+      "probabilities": {
+        "Amed Sporti̇f Faali̇yetler": 0.0009964,
+        "Arca Çorum FK": 0.0,
+        "Beşi̇ktaş A.Ş.": 0.0246704,
+        "Corendon Alanyaspor": 0.0,
+        "Erzurumspor FK": 0.0,
+        "Eyüpspor": 0.0,
+        "Fenerbahçe A.Ş.": 0.0454306,
+        "Galatasaray A.Ş.": 0.8732214,
+        "Gazi̇antep Futbol Kulübü A.Ş.": 0.0,
+        "Gençlerbi̇rli̇ği̇": 0.0,
+        "Göztepe A.Ş.": 4.4e-6,
+        "Kasimpaşa A.Ş.": 0.000045,
+        "Kocaeli̇spor": 0.000013,
+        "Samsunspor A.Ş.": 2e-7,
+        "Trabzonspor A.Ş.": 0.055593,
+        "Tümosan Konyaspor": 0.0,
+        "Çaykur Ri̇zespor A.Ş.": 4.2e-6,
+        "İstanbul Başakşehi̇r FK": 0.0000214
       }
     }
   ],
